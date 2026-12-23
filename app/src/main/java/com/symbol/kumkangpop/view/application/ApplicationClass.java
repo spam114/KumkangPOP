@@ -296,6 +296,8 @@ public class ApplicationClass extends Application {
                 menuItemArrayList.add(new MainMenuItem(2, 1, Users.Language == 0 ? getString(R.string.menu29) : getString(R.string.menu29_eng), false, R.drawable.swap_horiz_48px));
             }
         }
+        menuItemArrayList.add(new MainMenuItem(1, 1, Users.Language == 0 ? getString(R.string.menu32) : getString(R.string.menu32_eng), false, -1));
+        menuItemArrayList.add(new MainMenuItem(2, 1, Users.Language == 0 ? getString(R.string.menu33) : getString(R.string.menu33_eng), false, R.drawable.swap_horiz_48px));
 
         return menuItemArrayList;
     }

@@ -323,4 +323,18 @@ public interface DataApi {
     @POST("DeleteFieldAluminumFormReturn")
     Single<Common> DeleteFieldAluminumFormReturn(@Body SearchCondition searchCondition);
 
+    @POST("GetZone")
+    Single<Common> GetZone(@Body SearchCondition searchCondition);
+
+    @POST("GetZoneSeqNo")
+    Single<Common> GetZoneSeqNo(@Body SearchCondition searchCondition);
+
+    @POST("GetInventorySurvey")
+    Single<Common> GetInventorySurvey(@Body SearchCondition searchCondition);
+
+    @POST("SetInventorySurvey")
+    Single<Common> SetInventorySurvey(@Body SearchCondition searchCondition);
+
+    @POST("DeleteInventorySurvey")
+    Single<Common> DeleteInventorySurvey(@Body SearchCondition searchCondition);
 }

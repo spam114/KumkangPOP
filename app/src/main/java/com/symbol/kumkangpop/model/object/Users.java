@@ -46,4 +46,7 @@ public class Users {
     public static String LoginServiceAddress;
 
     public static int selectedLocationIndex = 0;
+    public static int SeqNo;//재고조사 회차 -1 이면 현재기준 가능한 회차가 셋팅이 되어있지 않다는 뜻
+
+
 }

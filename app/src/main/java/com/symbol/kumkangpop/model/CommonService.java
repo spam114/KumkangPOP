@@ -240,6 +240,21 @@ public class CommonService {
         else if(apiName.equals("DeleteFieldAluminumFormReturn")){
             return api.DeleteFieldAluminumFormReturn(sc);
         }
+        else if(apiName.equals("GetZone")){
+            return api.GetZone(sc);
+        }
+        else if(apiName.equals("GetZoneSeqNo")){
+            return api.GetZoneSeqNo(sc);
+        }
+        else if(apiName.equals("GetInventorySurvey")){
+            return api.GetInventorySurvey(sc);
+        }
+        else if(apiName.equals("SetInventorySurvey")){
+            return api.SetInventorySurvey(sc);
+        }
+        else if(apiName.equals("DeleteInventorySurvey")){
+            return api.DeleteInventorySurvey(sc);
+        }
         else {
             return null;
         }

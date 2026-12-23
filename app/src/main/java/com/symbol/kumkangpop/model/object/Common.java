@@ -33,4 +33,6 @@ public class Common {
     public ArrayList<ProdProcess> ProdProcessList;
     public ArrayList<Part> PartList;
     public ArrayList<PartSpec> PartSpecList;
+    public ArrayList<Zones> ZoneList;
+    public ArrayList<InventorySurvey> InventorySurveyList;
 }

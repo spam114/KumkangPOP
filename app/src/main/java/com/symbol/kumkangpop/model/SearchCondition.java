@@ -351,6 +351,15 @@ public class SearchCondition {
     @SerializedName("Status")
     public int Status;
 
+    @SerializedName("SeqNo")
+    public String SeqNo;
+
+    @SerializedName("Zone")
+    public String Zone;
+
+    @SerializedName("ZoneSeqNo")
+    public String ZoneSeqNo;
+
     public SearchCondition(){}
 
 }

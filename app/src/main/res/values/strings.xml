@@ -51,6 +51,9 @@
     <string name="menu29">A/S 입고</string>
     <string name="menu30">현장 포장 태그 발행</string>
     <string name="menu31">현장 알폼 회수(임대)</string>
+    <string name="menu32">재고 관리</string>
+    <string name="menu33">재고 조사</string>
+
 
     <string name="menu1_eng">Production Result</string>
     <string name="menu2_eng">Register Shot Blast</string>
@@ -83,6 +86,8 @@
     <string name="menu29_eng">A/S Receiving</string>
     <string name="menu30_eng">Field Packing Tag Issuance</string>
     <string name="menu31_eng">Field Aluminum Form Return (Rental)</string>
+    <string name="menu32_eng">Inventory</string>
+    <string name="menu33_eng">Inventory Survey</string>
 
     <string name="field_packing_tag_reprint">재출력</string>
     <string name="field_packing_tag_reprint_eng">Reprint</string>
