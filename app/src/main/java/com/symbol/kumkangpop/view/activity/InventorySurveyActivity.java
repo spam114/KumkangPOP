@@ -67,7 +67,7 @@ public class InventorySurveyActivity extends BaseActivity {
             public boolean onEditorAction(TextView v, int actionId, KeyEvent event) {
                 if (actionId == EditorInfo.IME_ACTION_DONE) { // IME_ACTION_SEARCH , IME_ACTION_GO
                     Users.SoundManager.playSound(0, 0, 3);//에러
-                    setInventorySurvey("E7-" + v.getText().toString());
+                    setInventorySurvey("EI-" + v.getText().toString());
                 }
                 return false;
             }
@@ -86,7 +86,7 @@ public class InventorySurveyActivity extends BaseActivity {
 
     private void GetMainData() {
         SearchCondition sc = new SearchCondition();
-        commonViewModel.Get_1("GetZone", sc);
+        commonViewModel.Get("GetZone", sc);
     }
 
     public void observerViewModel() {
@@ -107,7 +107,7 @@ public class InventorySurveyActivity extends BaseActivity {
                     public void onItemSelected(AdapterView<?> parent, View view, int position, long id) {
                         SearchCondition sc = new SearchCondition();
                         sc.Zone = binding.spinnerZone.getSelectedItem().toString();
-                        commonViewModel.Get_2("GetZoneSeqNo", sc);
+                        commonViewModel.Get2("GetZoneSeqNo", sc);
                     }
 
                     @Override
@@ -217,7 +217,7 @@ public class InventorySurveyActivity extends BaseActivity {
         sc.ZoneSeqNo = binding.spinnerZoneSeqNo.getSelectedItem().toString();
         sc.SeqNo = Integer.toString(Users.SeqNo);
         sc.ItemTag = itemTag;
-        commonViewModel.Get_3("GetInventorySurvey", sc);
+        commonViewModel.Get3("GetInventorySurvey", sc);
     }
 
     public void setInventorySurvey(String itemTag) {
@@ -227,7 +227,7 @@ public class InventorySurveyActivity extends BaseActivity {
         sc.ZoneSeqNo = binding.spinnerZoneSeqNo.getSelectedItem().toString();
         sc.UserID = Users.UserID;
         sc.SeqNo = Integer.toString(Users.SeqNo);
-        commonViewModel.Get_4("SetInventorySurvey", sc);
+        commonViewModel.Get4("SetInventorySurvey", sc);
     }
 
 

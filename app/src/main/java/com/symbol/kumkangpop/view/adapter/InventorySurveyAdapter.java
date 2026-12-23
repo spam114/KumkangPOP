@@ -198,7 +198,7 @@ public class InventorySurveyAdapter extends RecyclerView.Adapter<InventorySurvey
         SearchCondition sc = new SearchCondition();
         sc.ItemTag = itemTag;
         sc.SeqNo = Integer.toString(Users.SeqNo);
-        commonViewModel.Get_4("DeleteInventorySurvey", sc);
+        commonViewModel.Get4("DeleteInventorySurvey", sc);
     }
 
     public void addItem(InventorySurvey item) {
