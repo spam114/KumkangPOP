@@ -255,6 +255,9 @@ public class CommonService {
         else if(apiName.equals("DeleteInventorySurvey")){
             return api.DeleteInventorySurvey(sc);
         }
+        else if(apiName.equals("GetInventorySurveySeqNo")){
+            return api.GetInventorySurveySeqNo(sc);
+        }
         else {
             return null;
         }

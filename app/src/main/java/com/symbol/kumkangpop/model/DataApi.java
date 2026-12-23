@@ -337,4 +337,8 @@ public interface DataApi {
 
     @POST("DeleteInventorySurvey")
     Single<Common> DeleteInventorySurvey(@Body SearchCondition searchCondition);
+
+    @POST("GetInventorySurveySeqNo")
+    Single<Common> GetInventorySurveySeqNo(@Body SearchCondition searchCondition);
+
 }

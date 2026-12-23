@@ -10,6 +10,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
+import android.widget.Toast;
 
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.annotation.NonNull;
@@ -20,6 +21,7 @@ import com.google.zxing.integration.android.IntentIntegrator;
 import com.symbol.kumkangpop.R;
 import com.symbol.kumkangpop.databinding.RowMenuBinding;
 import com.symbol.kumkangpop.model.object.MainMenuItem;
+import com.symbol.kumkangpop.model.object.Users;
 import com.symbol.kumkangpop.view.activity.InventorySurveyActivity;
 import com.symbol.kumkangpop.view.activity.menu0.Activity0000;
 import com.symbol.kumkangpop.view.activity.menu1.Activity1000;
@@ -284,8 +286,12 @@ public class MainAdapter extends RecyclerView.Adapter<MainAdapter.ViewHolder> {
                     }
                     else if (item.menuName.equals(context.getString(R.string.menu33)) ||
                             item.menuName.equals(context.getString(R.string.menu33_eng))) {
-                        Intent intent = new Intent(context, InventorySurveyActivity.class);
-                        context.startActivity(intent);
+                        if(Users.SeqNo != -1){
+                            Intent intent = new Intent(context, InventorySurveyActivity.class);
+                            context.startActivity(intent);
+                        }else{
+                            Toast.makeText(context, Users.Language==0 ? "해당하는 재고조사 기간이 없습니다.": "There is no applicable inventory count period.", Toast.LENGTH_SHORT).show();
+                        }
                     }
                 }
             });

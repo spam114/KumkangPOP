@@ -120,11 +120,19 @@ public class MainActivity extends BaseActivity {
         binding.recyclerView.setAdapter(mainAdapter);
         backpressed = new BackPressControl(this);
 
+        GetSeqNo();
+
         /*if (Users.GboutSourcing) {//외주처의 경우 출고검수 사용금지
             mainAdapter.removeItem(17);
             //mainAdapter.notifyDataSetChanged();
         }*/
     }
+
+
+    private void GetSeqNo(){
+        commonViewModel.Get3("GetInventorySurveySeqNo", new SearchCondition());//재고조사 순번을 가져온다
+    }
+
 
     private void SetMC3300X() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
@@ -317,6 +325,16 @@ public class MainActivity extends BaseActivity {
                 finish();
             }
         });
+
+        commonViewModel.data3.observe(this, data -> {
+            if (data != null) {
+                Users.SeqNo = data.SeqNo;//재고조사 순번셋팅
+            } else {
+                Toast.makeText(this, Users.Language == 0 ? "서버 연결 오류" : "Server connection error", Toast.LENGTH_SHORT).show();
+                finish();
+            }
+        });
+
 
         //에러메시지
         commonViewModel.errorMsg.observe(this, models -> {

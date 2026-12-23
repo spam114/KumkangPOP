@@ -35,4 +35,5 @@ public class Common {
     public ArrayList<PartSpec> PartSpecList;
     public ArrayList<Zones> ZoneList;
     public ArrayList<InventorySurvey> InventorySurveyList;
+    public int SeqNo;//재고조사 회차 -1 이면 현재기준 가능한 회차가 셋팅이 되어있지 않다는 뜻
 }
