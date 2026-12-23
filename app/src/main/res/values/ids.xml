@@ -1,0 +1,4 @@
+<resources>
+    <item name="menu_field_packing_tag_reprint" type="id" />
+    <item name="menu_field_packing_tag_cancel" type="id" />
+</resources>

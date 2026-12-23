@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="384px"
+    android:layout_height="640px"
+    android:background="@android:color/white"
+    tools:ignore="PxUsage">
+
+    <TextView
+        android:id="@+id/tvLabelDate"
+        android:layout_width="336px"
+        android:layout_height="34px"
+        android:layout_marginLeft="24px"
+        android:layout_marginTop="16px"
+        android:gravity="center_vertical"
+        android:textColor="@android:color/black"
+        android:textSize="20px"
+        tools:text="날짜 : 2026-11-09" />
+
+    <TextView
+        android:id="@+id/tvLabelSite"
+        android:layout_width="336px"
+        android:layout_height="54px"
+        android:layout_below="@id/tvLabelDate"
+        android:layout_marginLeft="24px"
+        android:layout_marginTop="2px"
+        android:gravity="center_vertical"
+        android:maxLines="2"
+        android:textColor="@android:color/black"
+        android:textSize="18px"
+        tools:text="현장 : BINASTRA BUILDERS SDN BHD(VIVIDZ)" />
+
+    <TextView
+        android:id="@+id/tvLabelItemName"
+        android:layout_width="336px"
+        android:layout_height="34px"
+        android:layout_below="@id/tvLabelSite"
+        android:layout_marginLeft="24px"
+        android:layout_marginTop="2px"
+        android:gravity="center_vertical"
+        android:textColor="@android:color/black"
+        android:textSize="20px"
+        tools:text="품목 : AL-WALL" />
+
+    <TextView
+        android:id="@+id/tvLabelSpecification"
+        android:layout_width="336px"
+        android:layout_height="34px"
+        android:layout_below="@id/tvLabelItemName"
+        android:layout_marginLeft="24px"
+        android:layout_marginTop="2px"
+        android:gravity="center_vertical"
+        android:textColor="@android:color/black"
+        android:textSize="20px"
+        tools:text="규격 : 600*2400" />
+
+    <TextView
+        android:id="@+id/tvLabelQuantity"
+        android:layout_width="336px"
+        android:layout_height="34px"
+        android:layout_below="@id/tvLabelSpecification"
+        android:layout_marginLeft="24px"
+        android:layout_marginTop="2px"
+        android:gravity="center_vertical"
+        android:textColor="@android:color/black"
+        android:textSize="20px"
+        tools:text="수량 : 10 EA" />
+
+    <ImageView
+        android:id="@+id/imvLabelQr"
+        android:layout_width="200px"
+        android:layout_height="200px"
+        android:layout_below="@id/tvLabelQuantity"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="44px"
+        android:contentDescription="@null"
+        android:scaleType="fitCenter"
+        tools:src="@drawable/ic_m110_qr_preview" />
+
+    <TextView
+        android:id="@+id/tvLabelQrText"
+        android:layout_width="336px"
+        android:layout_height="34px"
+        android:layout_below="@id/imvLabelQr"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="4px"
+        android:gravity="center"
+        android:textColor="@android:color/black"
+        android:textSize="20px"
+        tools:text="LT-2611100001" />
+
+    <ImageView
+        android:id="@+id/imvLabelLogo"
+        android:layout_width="200px"
+        android:layout_height="56px"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="30px"
+        android:contentDescription="@null"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logo3" />
+
+</RelativeLayout>

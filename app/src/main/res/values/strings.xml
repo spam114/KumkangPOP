@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">KK POP</string>
-    <string name="service_address">http://211.245.239.53:2224/Service/json/</string><!--본DB-->
+    <string name="service_address">https://link.kumkangkind.com:2224/Service/json/</string><!--본DB-->
     <string name="service_address_test">http://211.245.239.53:2228/Service/json/</string><!--테스트DB-->
     <string name="service_address_kkm">http://211.245.239.53:2230/Service/json/</string><!--KKM-->
     <!--192.168.1.68-->
