@@ -87,7 +87,7 @@
     <string name="menu30_eng">Field Packing Tag Issuance</string>
     <string name="menu31_eng">Field Aluminum Form Return (Rental)</string>
     <string name="menu32_eng">Inventory</string>
-    <string name="menu33_eng">Inventory Survey</string>
+    <string name="menu33_eng">Inventory Count</string>
 
     <string name="field_packing_tag_reprint">재출력</string>
     <string name="field_packing_tag_reprint_eng">Reprint</string>
