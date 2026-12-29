@@ -80,7 +80,7 @@ public class InventorySurveyActivity extends BaseActivity {
             binding.txtCoil.setText("Tag No");
             binding.txtPart.setText("Part/Spec");
             binding.txtQty.setText("Qty");
-            binding.edtNumber.setHint("Please enter. if it is not recognized.");
+            binding.edtNumber.setHint("If scan fails, enter Tag No. without \"EI-\"");
         }
     }
 
